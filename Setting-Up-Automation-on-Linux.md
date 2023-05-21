@@ -1,4 +1,4 @@
-## Auto-Running a File on Login, Once per Day, or Hourly using cron
+## Auto-running a file on login, once per day, or hourly using cron
 
 This guide will walk you through the steps to configure cron to automatically run any file on login, once per day, or hourly.
 
@@ -48,7 +48,7 @@ This guide will walk you through the steps to configure cron to automatically ru
 
 That's it! You have successfully set up cron to auto-run a file on Linux.
 
-## Creating a Shell Script to Run Multiple Python Projects at Once and Optional Steps for Opening Programs and Creating a Shortcut to Run On Demand From Desktop
+## Creating a shell script to run multiple python projects at once, optional steps for opening programs and creating a shortcut to run on demand from desktop
 
 This guide will walk you through the steps to create a shell script that can run multiple Python projects. Additionally, it includes optional steps for opening programs. 
 
