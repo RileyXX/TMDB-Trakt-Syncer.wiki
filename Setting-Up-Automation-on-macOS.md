@@ -1,3 +1,53 @@
+## Auto-Running a File on Login, Once per Day, or Hourly using cron
+
+This guide will walk you through the steps to configure cron to automatically run any file on login, once per day, or hourly.
+
+### Steps
+
+1. Open a terminal.
+
+2. Edit the cron table by running the following command:
+
+   ```shell
+   crontab -e
+   ```
+
+3. If prompted, choose your preferred text editor.
+
+4. Configure the cron job:
+   - To run a file on login:
+     - Add the following line to the cron table:
+
+       ```shell
+       @reboot /path/to/your/file.sh
+       ```
+
+       Replace `/path/to/your/file.sh` with the actual path to the file you want to run on login.
+
+   - To run a file once per day:
+     - Add the following line to the cron table:
+
+       ```shell
+       0 0 * * * /path/to/your/file.sh
+       ```
+
+       Replace `/path/to/your/file.sh` with the actual path to the file you want to run once per day.
+
+   - To run a file hourly:
+     - Add the following line to the cron table:
+
+       ```shell
+       0 * * * * /path/to/your/file.sh
+       ```
+
+       Replace `/path/to/your/file.sh` with the actual path to the file you want to run hourly.
+
+5. Save the cron table and exit the text editor.
+
+6. The cron job is now scheduled to run the specified file at the specified time interval.
+
+That's it! You have successfully set up cron to auto-run a file on Linux.
+
 ## macOS: Creating a Shell Script to Run Multiple Python Projects at Once and Optional Steps for Opening Programs and Creating a Shortcut to Run On Demand From Desktop
 
 This guide will walk you through the steps to create a shell script that can run multiple Python projects. Additionally, it includes optional steps for opening programs.
@@ -76,71 +126,3 @@ open -a program3
    - The script will run in the terminal, executing the specified Python projects (and opening programs if included).
 
 That's it! You have successfully created a shell script to run multiple Python projects on macOS, and created a shortcut on the desktop for easy execution of the script. The "Run Projects" folder can be created in any desired location on your system.
-
-## macOS: Auto-Running a File on Login, Once per Day, or Hourly using launchd
-
-This guide will walk you through the steps to configure launchd to automatically run any file on login, once per day, or hourly.
-
-### Steps
-
-1. Open a text editor.
-
-2. Create a new plist file with the following content:
-
-   ```xml
-   <?xml version="1.0" encoding="UTF-8"?>
-   <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-   <plist version="1.0">
-   <dict>
-       <key>Label</key>
-       <string>com.example.yourfile</string>
-       <key>ProgramArguments</key>
-       <array>
-           <string>/path/to/your/file.sh</string>
-       </array>
-       <key>RunAtLoad</key>
-       <true/>
-       <!-- For once-per-day execution, uncomment the following keys and set the desired time -->
-       <!--
-       <key>StartCalendarInterval</key>
-       <dict>
-           <key>Hour</key>
-           <integer>0</integer>
-           <key>Minute</key>
-           <integer>0</integer>
-       </dict>
-       -->
-       <!-- For hourly execution, uncomment the following key -->
-       <!--
-       <key>StartInterval</key>
-       <integer>3600</integer>
-       -->
-   </dict>
-   </plist>
-   ```
-
-   Replace `/path/to/your/file.sh` with the actual path to the file you want to run.
-
-3. Save the plist file with a descriptive name and the `.plist` extension, for example, `com.example.yourfile.plist`.
-
-4. Open a terminal.
-
-5. Move the plist file to the `~/Library/LaunchAgents` directory by running the following command:
-
-   ```shell
-   mv /path/to/com.example.yourfile.plist ~/Library/LaunchAgents/
-   ```
-
-   Replace `/path/to/com.example.yourfile.plist` with the actual path to your plist file.
-
-6. Load the plist file using the `launchctl` command:
-
-   ```shell
-   launchctl load ~/Library/LaunchAgents/com.example.yourfile.plist
-   ```
-
-   Replace `com.example.yourfile.plist` with the actual filename of your plist file.
-
-7. The file will now run automatically on login, once per day, or hourly according to the specified configuration.
-
-That's it! You have successfully set up launchd to auto-run a file on macOS.
