@@ -1,4 +1,4 @@
-## Auto-Running a File on Login, Once per Day, or Hourly using Task Scheduler (Background Execution)
+## Auto-running a file on login, once per day, or hourly using task scheduler (background execution)
 
 This guide will walk you through the steps to configure Windows Task Scheduler to automatically run any file on login, once per day, or hourly, ensuring it runs in the background without displaying a prompt window.
 
@@ -46,7 +46,7 @@ This guide will walk you through the steps to configure Windows Task Scheduler t
 
 That's it! You have successfully set up Windows Task Scheduler to auto-run any file on login, once per day, or hourly as part of the "At log on" trigger, ensuring it runs in the background without a prompt window.
 
-## Creating a .bat File to Run Multiple Python Projects at Once, Optional Steps for Opening Programs and Creating a Shortcut to Run On Demand From Desktop
+## Creating a .bat file to run multiple python projects at once, optional steps for opening programs and creating a shortcut to run on demand from desktop
 
 This guide will walk you through the steps to create a .bat file that can run multiple Python projects installed with path variables. Additionally, it includes optional steps for opening multiple programs and creating a shortcut with an icon for easy on-demand execution from the desktop.
 
