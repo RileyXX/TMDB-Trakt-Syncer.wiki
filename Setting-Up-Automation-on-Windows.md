@@ -5,7 +5,7 @@ This guide will walk you through the steps to configure Windows Task Scheduler t
 ### Steps
 
 1. Place the File:
-   - Place the file you want to run in a specific location on your computer. For example, you can create a folder called "AutoRun" in your user directory and place a filed called "AutoRun.bat" inside it.
+   - Place the file you want to run in a specific location on your computer. For example, you can create a folder called "AutoRun" in your user directory and place a filed called "AutoRun.bat" or "AutoRun.py" inside it.
 
 2. Open Task Scheduler:
    - Press `Win + R` to open the "Run" dialog box.
@@ -46,41 +46,39 @@ This guide will walk you through the steps to configure Windows Task Scheduler t
 
 That's it! You have successfully set up Windows Task Scheduler to auto-run any file on login, once per day, or hourly as part of the "At log on" trigger, ensuring it runs in the background without a prompt window.
 
-## Creating a .bat file to run multiple python projects at once, optional steps for opening programs and creating a shortcut to run on demand from desktop
+I apologize for the confusion. I will restructure the instructions to create a separate section for opening programs. Please find the modified version below:
 
-This guide will walk you through the steps to create a .bat file that can run multiple Python projects installed with path variables. Additionally, it includes optional steps for opening multiple programs and creating a shortcut with an icon for easy on-demand execution from the desktop.
+Apologies for the confusion. Here's the modified version with a separate section for creating a shortcut with an icon:
+
+## Creating a .bat file to run multiple Python projects or programs at once
+
+This guide will walk you through the steps to create a `.bat` file that can run multiple Python projects or programs installed with path variables. Additionally, it includes optional steps for opening programs before execution.
 
 ### Prerequisites
 
 Before you begin, ensure the following:
 
 - Python is installed on your system.
-- The Python projects you want to run are installed and added to the system's PATH environment variable. Projects installed with pip are typically already added to the system's PATH environment variable.
+- The Python projects or programs you want to run are installed and added to the system's PATH environment variable. Projects installed with pip are typically already added to the system's PATH environment variable.
 
 ### Steps
 
 1. Open a text editor and create a new file called `run_projects.bat`.
 
-2. Add the following lines to the file:
+2. Add the following lines to the file, replacing `project1`, `project2`, and `project3` with the actual names of your Python projects or programs. You can add as many lines as needed for each project or program.
 
-```batch
-@echo off
+   ```batch
+   @echo off
 
-python -m project1
+   python -m project1
 
-python -m project2
+   python -m project2
 
-python -m project3
+   python -m project3
 
-```
+   ```
 
-   Replace `project1`, `project2`, and `project3` with the actual names of your Python projects. You can add as many lines as needed for each project.
-
-3. Save the file with a `.bat` extension, for example, `run_projects.bat`.
-
-4. (Optional) Steps to Open Multiple Programs:
-
-   If you want to open multiple programs (e.g. Plex Media Server), add the following lines to the `.bat` file.
+   If you want to open programs before running the Python projects, add the following lines to the `.bat` file, replacing `program1.exe`, `program2.exe`, and `program3.exe` with the actual paths to the programs you want to open. You can add as many lines as needed for each program.
 
    ```batch
    start "" "C:\path\to\program1.exe"
@@ -90,27 +88,34 @@ python -m project3
    start "" "C:\path\to\program3.exe"
    ```
 
-   Replace `program1.exe`, `program2.exe`, and `program3.exe` with the actual paths to the programs you want to open. You can add as many lines as needed for each program.
+3. Save the file with a `.bat` extension, for example, `run_projects.bat`.
 
-5. (Optional) Creating a Shortcut with an Icon:
+## Creating a Shortcut with an Icon
 
-   To create a shortcut with an icon for easy on-demand execution from the desktop, follow these steps:
+This section explains how to create a shortcut with an icon for easy on-demand execution of the `.bat` file from the desktop.
 
-   - Right-click on the desktop and select "New" > "Shortcut".
-   - In the "Create Shortcut" dialog, click "Browse" and navigate to the location of the `.bat` file.
-   - Click "Next".
-   - Provide a name for the shortcut, for example, "Run Projects".
-   - Click "Finish".
-   - Right-click on the newly created shortcut and select "Properties".
-   - In the "Properties" dialog, click "Change Icon" and browse to select an icon file of your choice.
-   - Click "OK" to save the changes.
+#### Steps
 
-6. Run the .bat File:
+1. Right-click on the desktop and select "New" > "Shortcut".
 
-   - Double-click the `.bat` file or shortcut you created to execute it. This will run the specified Python projects (and open programs if included) in the order specified.
+2. In the "Create Shortcut" dialog, click "Browse" and navigate to the location of the `.bat` file you created.
 
-7. (Optional) Run the Shortcut:
+3. Click "Next".
 
-   - Double-click the shortcut you created on the desktop to execute the `.bat` file and run the Python projects (and open programs if included).
+4. Provide a name for the shortcut, for example, "Run Projects".
 
-That's it! You have successfully created a `.bat` file to run multiple Python projects, optionally opening multiple programs before execution, and optionally created a shortcut with an icon for easy on-demand execution from the desktop.
+5. Click "Finish".
+
+6. Right-click on the newly created shortcut and select "Properties".
+
+7. In the "Properties" dialog, click "Change Icon" and browse to select an icon file of your choice.
+
+8. Click "OK" to save the changes.
+
+Now you have a shortcut on your desktop that you can double-click to execute the `.bat` file and run your Python projects or programs (if included). The creation of a shortcut with an icon provides a convenient way to execute the `.bat` file on demand.
+
+9. Run the .bat File:
+
+   - Double-click the `.bat` file you created to execute it. This will run the specified Python projects or programs (if included) in the order specified.
+
+That's it! By following these instructions, you have successfully created a `.bat` file to run multiple Python projects or programs at once, with the option to open programs before execution, and created a shortcut with an icon for easy on-demand execution from the desktop.
