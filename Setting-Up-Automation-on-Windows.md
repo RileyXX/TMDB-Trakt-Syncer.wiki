@@ -45,10 +45,6 @@ This guide will walk you through the steps to configure Windows Task Scheduler t
 
 That's it! You have successfully set up Windows Task Scheduler to auto-run any file on login, once per day, or hourly as part of the "At log on" trigger, ensuring it runs in the background without a prompt window.
 
-I apologize for the confusion. I will restructure the instructions to create a separate section for opening programs. Please find the modified version below:
-
-Apologies for the confusion. Here's the modified version with a separate section for creating a shortcut with an icon:
-
 ## Creating a .bat file to run multiple Python projects or programs at once
 
 This guide will walk you through the steps to create a `.bat` file that can run multiple Python projects or programs installed with path variables. Additionally, it includes optional steps for opening programs before execution.
