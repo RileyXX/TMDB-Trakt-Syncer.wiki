@@ -33,7 +33,6 @@ This guide will walk you through the steps to configure Windows Task Scheduler t
    - Under "Actions", click "New" and set the action as follows:
      - Action: Start a program
      - Program/script: Browse and select the file you want to run. Provide the full path to the file if it is located outside the system's PATH environment variable.
-     - Add arguments (if necessary): Specify any additional arguments or parameters required by the file.
      - Start in: Provide the full path to the folder containing the file.
    - Configure any additional settings as needed (e.g., conditions, settings, etc.).
    - Click "OK" to save the task.
