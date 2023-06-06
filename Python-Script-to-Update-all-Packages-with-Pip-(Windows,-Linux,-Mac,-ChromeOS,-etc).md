@@ -3,7 +3,9 @@
 ```python
 import subprocess
 
-ignored_packages = ['chromedriver-py']  # Add or remove which python packages/projects you would like to ignore from auto-updates e.g. ['Project 1', 'Project 2', 'Project 3'] or no packages with []
+# Add or remove which python packages/projects you would like to ignore from auto-updates
+# e.g. ['Project 1', 'Project 2', 'Project 3'] or no packages with []
+ignored_packages = ['chromedriver-py']
 
 subprocess.call(['pip', 'install', '--upgrade', 'pip'])
 
