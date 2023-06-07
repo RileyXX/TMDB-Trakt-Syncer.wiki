@@ -48,7 +48,6 @@ This guide will walk you through the steps to configure cron to automatically ru
 
 That's it! You have successfully set up cron to auto-run a file on Linux.
 
-Certainly! Here's the modified version with the "Creating a Shortcut with an Icon for Scripts or Programs" section as steps for making an alias for a script or program on macOS:
 
 ## Creating a shell script to run multiple Python projects or programs at once
 
