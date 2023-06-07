@@ -48,7 +48,6 @@ This guide will walk you through the steps to configure cron to automatically ru
 
 That's it! You have successfully set up cron to auto-run a file on Linux.
 
-Sure! Here's the modified version using GitHub Markdown format for Linux:
 
 ## Creating a shell script to run multiple Python projects or programs at once
 
