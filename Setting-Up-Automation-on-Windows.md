@@ -1,60 +1,6 @@
-## Auto-running a file on login, once per day, or hourly using task scheduler (background execution)
-
-This guide will walk you through the steps to configure Windows Task Scheduler to automatically run any file on login, once per day, or hourly, ensuring it runs in the background without displaying a prompt window.
-
-### Steps
-
-1. Place the File:
-   - Place the file you want to run in a specific location on your computer. For example, you can create a folder called "AutoRun" in your user directory and place a filed called "AutoRun.bat" or "AutoRun.py" inside it.
-
-2. Open Task Scheduler:
-   - Press `Win + R` to open the "Run" dialog box.
-   - Type `taskschd.msc` and press Enter. This will open the Task Scheduler.
-
-3. Create a New Task:
-   - In the Task Scheduler window, click on "Create Task" in the right-hand pane.
-
-4. Configure the Task:
-   - Provide a name and description for the task (e.g., "AutoRunFile").
-   - Choose "Run whether the user is logged on or not" for executing in the background without a prompt window. Or choose "Run only when user is logged on" to display the prompt window.
-   - Select "Trigger" and choose "At log on" for login-based execution.
-     - (Optional) For hourly execution as part of "At log on":
-       - Click "New" under "Actions".
-       - Set the action as follows:
-         - Action: Start a program
-         - Program/script: Browse and select the file you want to run. Provide the full path to the file if it is located outside the system's PATH environment variable.
-         - Start in: Provide the full path to the folder containing the file.
-       - Click "OK" to save the action.
-       - Set the desired "Delay task for" time to specify the interval between log on and executing the task.
-   - (Optional) For once-per-day execution:
-     - Select "Trigger" and choose "Daily".
-     - Set the frequency to "1" and select the desired time of day to run the task.
-   - Select the appropriate user account for which the task should run.
-   - Under "Actions", click "New" and set the action as follows:
-     - Action: Start a program
-     - Program/script: Browse and select the file you want to run. Provide the full path to the file if it is located outside the system's PATH environment variable.
-     - Start in: Provide the full path to the folder containing the file.
-   - Configure any additional settings as needed (e.g., conditions, settings, etc.).
-   - Click "OK" to save the task.
-
-5. Test the Auto-Startup and Background Execution:
-   - Select the task you created and click Run in the right side panel to test the setup.
-   - Restart your computer to test the setup for login-based execution.
-   - Alternatively, wait for the scheduled time to test the setup for once-per-day or hourly execution.
-   - After login or at the scheduled time, the specified file should run in the background without displaying a prompt window. You can verify this by checking if the file executes as expected.
-
-That's it! You have successfully set up Windows Task Scheduler to auto-run any file on login, once per day, or hourly as part of the "At log on" trigger, ensuring it runs in the background without a prompt window.
-
 ## Creating a .bat file to run multiple Python projects or programs at once
 
 This guide will walk you through the steps to create a `.bat` file that can run multiple Python projects or programs installed with path variables. Additionally, it includes optional steps for opening programs before execution.
-
-### Prerequisites
-
-Before you begin, ensure the following:
-
-- Python is installed on your system.
-- The Python projects or programs you want to run are installed and added to the system's PATH environment variable. Projects installed with pip are typically already added to the system's PATH environment variable.
 
 ### Steps
 
@@ -114,3 +60,51 @@ Now you have a shortcut on your desktop that you can double-click to execute the
    - Double-click the `.bat` file you created to execute it. This will run the specified Python projects or programs (if included) in the order specified.
 
 That's it! By following these instructions, you have successfully created a `.bat` file to run multiple Python projects or programs at once, with the option to open programs before execution, and created a shortcut with an icon for easy on-demand execution from the desktop.
+
+
+## Auto-running a file on login, once per day, or hourly using task scheduler (background execution)
+
+This guide will walk you through the steps to configure Windows Task Scheduler to automatically run any file on login, once per day, or hourly, ensuring it runs in the background without displaying a prompt window.
+
+### Steps
+
+1. Place the File:
+   - Place the file you want to run in a specific location on your computer. For example, you can create a folder called "AutoRun" in your user directory and place a filed called "AutoRun.bat" or "AutoRun.py" inside it.
+
+2. Open Task Scheduler:
+   - Press `Win + R` to open the "Run" dialog box.
+   - Type `taskschd.msc` and press Enter. This will open the Task Scheduler.
+
+3. Create a New Task:
+   - In the Task Scheduler window, click on "Create Task" in the right-hand pane.
+
+4. Configure the Task:
+   - Provide a name and description for the task (e.g., "AutoRunFile").
+   - Choose "Run whether the user is logged on or not" for executing in the background without a prompt window. Or choose "Run only when user is logged on" to display the prompt window.
+   - Select "Trigger" and choose "At log on" for login-based execution.
+     - (Optional) For hourly execution as part of "At log on":
+       - Click "New" under "Actions".
+       - Set the action as follows:
+         - Action: Start a program
+         - Program/script: Browse and select the file you want to run. Provide the full path to the file if it is located outside the system's PATH environment variable.
+         - Start in: Provide the full path to the folder containing the file.
+       - Click "OK" to save the action.
+       - Set the desired "Delay task for" time to specify the interval between log on and executing the task.
+   - (Optional) For once-per-day execution:
+     - Select "Trigger" and choose "Daily".
+     - Set the frequency to "1" and select the desired time of day to run the task.
+   - Select the appropriate user account for which the task should run.
+   - Under "Actions", click "New" and set the action as follows:
+     - Action: Start a program
+     - Program/script: Browse and select the file you want to run. Provide the full path to the file if it is located outside the system's PATH environment variable.
+     - Start in: Provide the full path to the folder containing the file.
+   - Configure any additional settings as needed (e.g., conditions, settings, etc.).
+   - Click "OK" to save the task.
+
+5. Test the Auto-Startup and Background Execution:
+   - Select the task you created and click Run in the right side panel to test the setup.
+   - Restart your computer to test the setup for login-based execution.
+   - Alternatively, wait for the scheduled time to test the setup for once-per-day or hourly execution.
+   - After login or at the scheduled time, the specified file should run in the background without displaying a prompt window. You can verify this by checking if the file executes as expected.
+
+That's it! You have successfully set up Windows Task Scheduler to auto-run any file on login, once per day, or hourly as part of the "At log on" trigger, ensuring it runs in the background without a prompt window.
